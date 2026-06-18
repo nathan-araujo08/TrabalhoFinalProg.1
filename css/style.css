@@ -1,0 +1,209 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    line-height:1.6;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+    padding:50px 0;
+}
+
+header{
+    background:#111827;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    margin-top:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    border:4px solid #38bdf8;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#38bdf8;
+    color:black;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:10px;
+    font-weight:bold;
+}
+
+h2{
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skills span{
+    background:#38bdf8;
+    color:black;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:bold;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+input,
+textarea,
+select{
+    padding:12px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.radio-group{
+    display:flex;
+    gap:20px;
+}
+
+.redes{
+    margin-top:30px;
+}
+
+footer{
+    text-align:center;
+    background:#111827;
+    padding:20px;
+}
+
+/* TABLET */
+
+@media(max-width:1024px){
+
+    .skills{
+        justify-content:center;
+    }
+
+}
+
+/* CELULAR */
+
+@media(max-width:768px){
+
+    nav{
+        display:flex;
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .skills{
+        flex-direction:column;
+    }
+
+    .radio-group{
+        flex-direction:column;
+    }
+
+    .hero img{
+        width:130px;
+        height:130px;
+    }
+
+}
+.jogo {
+    width: 80%;
+    margin: auto;
+}
+
+.fase {
+    margin: 30px 0;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+.figuras {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.opcoes button {
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .figuras {
+        font-size: 35px;
+    }
+
+    .opcoes button {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .figuras {
+        font-size: 25px;
+    }
+
+    .opcoes button {
+        width: 40px;
+        height: 40px;
+    }
+}
